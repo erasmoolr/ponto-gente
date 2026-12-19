@@ -1,0 +1,19 @@
+# Segredos e credenciais (NUNCA subir!)
+.env
+*.env
+
+# Ambiente virtual do Python
+.venv/
+venv/
+env/
+
+# Cache automático do Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Logs e arquivos locais de editor
+*.log
+.vscode/
+.idea/
+.DS_Store

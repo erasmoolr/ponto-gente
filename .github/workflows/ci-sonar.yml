@@ -1,0 +1,12 @@
+name : CI - SonarQube
+on:
+  push:
+    branches: [ 1 item ]
+pull_request:
+    branches: [ 1 item ]
+jobs:
+  sonar-check:
+    name: Validar código e enviar para o SonarQube
+    runs-on: ubuntu-latest
+    steps: 5 items
+      
