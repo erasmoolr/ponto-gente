@@ -31,7 +31,7 @@ jobs:
         run: python -m py_compile main.py criar_tabelas.py
 
       - name: Executar análise no SonarCloud
-        uses: SonarSource/sonarcloud-github-action@master
+        uses: SonarSource/sonarqube-scan-action@v5.0.0
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
